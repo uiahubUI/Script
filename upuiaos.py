@@ -1,5 +1,3 @@
-python3 -m pip install ten_module
-
 import requests
 import base64
 
